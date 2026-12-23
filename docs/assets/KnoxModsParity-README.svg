@@ -1,14 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
   <title id="title">KnoxModsParity</title>
-  <rect x="16" y="16" width="480" height="480" rx="100" fill="#222a2a"/>
-  <rect x="22" y="22" width="468" height="468" rx="94" fill="none" stroke="#687775" stroke-width="4"/>
-  <g fill="#303c3b" stroke="#e0e5df" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M92 123h81l45 45v154H92z"/>
-    <path d="M173 123v45h45M116 214h78M116 246h78" fill="none"/>
-    <path d="M294 123h81l45 45v154H294z"/>
-    <path d="M375 123v45h45M318 214h78M318 246h78" fill="none"/>
+  <rect width="512" height="512" fill="#101010"/>
+  <!-- A4 envelope: 140 × 198, or 210:297. -->
+  <g fill="#1b1b1b" stroke="#d8d6d1" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 157h95l45 45v153H52z"/>
+    <path d="M147 157v45h45M76 226h44M76 254h92M76 282h92M76 310h92" fill="none"/>
+    <path d="M320 157h95l45 45v153H320z"/>
+    <path d="M415 157v45h45M344 226h44M344 254h92M344 282h92M344 310h92" fill="none"/>
   </g>
-  <path d="M234 208h44M234 236h44" fill="none" stroke="#c3a36b" stroke-width="10" stroke-linecap="round"/>
-  <circle cx="256" cy="345" r="52" fill="#c3a36b" stroke="#222a2a" stroke-width="10"/>
-  <path d="m232 345 16 16 34-35" fill="none" stroke="#222a2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="38" fill="#a63d3d"/>
+  <path d="m237 256 13 13 25-27" fill="none" stroke="#d8d6d1" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
