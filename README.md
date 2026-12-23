@@ -1,8 +1,11 @@
 # KnoxModsParity
 
+<img src="docs/assets/KnoxModsParity-README.svg" alt="KnoxModsParity" width="128">
+
 [![Project Zomboid — B42.23](https://img.shields.io/badge/Project%20Zomboid-B42.23-876f49)](https://store.steampowered.com/app/108600/Project_Zomboid/)
 [![ZombieBuddy](https://img.shields.io/badge/Java-ZombieBuddy-2563eb)](https://github.com/zed-0xff/ZombieBuddy)
 [![CI](https://github.com/Duby67/KnoxModsParity/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/Duby67/KnoxModsParity/actions/workflows/ci.yml)
+[![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-7c3aed)](LICENSE)
 ![Steam Workshop — скоро](https://img.shields.io/badge/Steam%20Workshop-%D0%A1%D0%BA%D0%BE%D1%80%D0%BE-171a21?logo=steam&logoColor=white)
 
 Java-мод для Project Zomboid, предназначенный для диагностики и устранения расхождений модов между клиентом и сервером. Основа модификации движка — [ZombieBuddy](https://github.com/zed-0xff/ZombieBuddy).
