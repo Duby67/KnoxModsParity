@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">KnoxModsParity</title>
+  <rect x="16" y="16" width="480" height="480" rx="100" fill="#222a2a"/>
+  <rect x="22" y="22" width="468" height="468" rx="94" fill="none" stroke="#687775" stroke-width="4"/>
+  <g fill="#303c3b" stroke="#e0e5df" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 123h81l45 45v154H92z"/>
+    <path d="M173 123v45h45M116 214h78M116 246h78" fill="none"/>
+    <path d="M294 123h81l45 45v154H294z"/>
+    <path d="M375 123v45h45M318 214h78M318 246h78" fill="none"/>
+  </g>
+  <path d="M234 208h44M234 236h44" fill="none" stroke="#c3a36b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="345" r="52" fill="#c3a36b" stroke="#222a2a" stroke-width="10"/>
+  <path d="m232 345 16 16 34-35" fill="none" stroke="#222a2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,21 @@
+# Java tooling and generated files
+.gradle/
+/build/
+/dist/
+*.class
+*.jar
+
+# Local game files and diagnostics
+/upstream/
+/work/
+*.log
+
+# Local editor and agent configuration
+.idea/
+.vscode/
+/.agents/
+/.codex/
+.DS_Store
+Thumbs.db
+.env
+.env.*
